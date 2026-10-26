@@ -1,0 +1,6 @@
+{
+  "name": "The Mughal's Dastarkhwan - Lucknow",
+  "description": "House of Mughlai Delicacies. Premium restaurant website demo featuring authentic Awadhi gastronomy, digital menu, gallery, and dining details in Kaiserbagh, Lucknow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
